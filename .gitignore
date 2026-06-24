@@ -1,0 +1,9 @@
+# Nunca enviar para o GitHub
+.env
+carradar.db
+__pycache__/
+*.pyc
+.DS_Store
+
+.env.txt
+.env.exemplo
